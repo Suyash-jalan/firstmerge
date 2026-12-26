@@ -1,0 +1,105 @@
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Build outputs
+dist/
+build/
+out/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE and Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.sublime-project
+*.sublime-workspace
+
+# OS specific
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+
+# Testing
+coverage/
+.nyc_output/
+*.lcov
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# WASM files (download separately if needed)
+*.wasm
+server/wasm/
+
+# Cache directories
+.cache/
+.parcel-cache/
+
+# Lock files (optional - uncomment if you want to track these)
+# package-lock.json
+# yarn.lock
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# System files
+*.pid
+*.seed
+*.pid.lock
+
+# Optional REPL history
+.node_repl_history
+
+# Logs
+logs/
+*.log
+
+# Local development
+.local/
+*.local
+
+# Session files
+session/
+.session
+
+# Vite cache
+.vite/
+
+# Tailwind cache
+.tailwindcss/
+
+# Tree-sitter cache
+.tree-sitter-cache/
+
+# GitHub specific
+.github/workflows/secrets.yml
+
+# Production
+/server/dist/
+/client/dist/
+/client/build/
